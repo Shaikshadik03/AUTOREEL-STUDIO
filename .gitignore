@@ -1,0 +1,33 @@
+# Dependencies & Build Outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment Variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Generated Media & Outputs
+output/
+*.mp4
+*.mp3
+*.wav
+*.mov
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
